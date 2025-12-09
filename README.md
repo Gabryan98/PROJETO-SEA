@@ -59,7 +59,7 @@ Garantir que o usuário consiga cadastrar um novo funcionário com sucesso, pree
 #### I. Acessar a aplicação
 ```js
 cy.visit('https://analista-teste.seatecnologia.com.br/');
-
+```
 ## II. Abrir a tela de cadastro
 Clique no botão **“Adicionar Funcionário”** na tela de listagem.
 
@@ -178,11 +178,11 @@ Este teste **não valida regras de negócio**, mas garante que a interface estej
 ## II. Garantir que as dependências estejam instaladas:
 ```bash
 npm install
-
+```
 ## III. No terminal, executar:
 ```bash
 npx cypress open
-
+```
 ## IV. Selecionar o modo *E2E Testing* e o navegador (Chrome)
 
 Após abrir o painel do Cypress:
